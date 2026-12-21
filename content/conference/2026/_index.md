@@ -56,6 +56,10 @@ The **14th GStreamer Conference** brings the community together in **Prague, Cze
 
 It runs right after the **[Embedded Linux Conference Europe](https://events.linuxfoundation.org/embedded-linux-conference-europe/)**, and the weekend dates make it easy for ELCE attendees to stay on and join us.
 
+## Recorded talks {#recordings}
+
+Talks have been recorded by Ubicast and are available at [GStreamer Conference 2026 videos](https://gstconf.ubicast.tv/channels/gstreamer-conference-2026).
+
 ## Details
 
 The GStreamer Conference is where developers, community members, decision-makers, industry partners, researchers and students meet to share what is new in the GStreamer multimedia framework and in open source, cross-platform multimedia.
@@ -189,7 +193,7 @@ We have an exciting range of topics and speakers lined up for you again this yea
 - ...and more to come
 - *Submit *your* lightning talk [now](https://indico.freedesktop.org/event/14/abstracts/)!*
 
-Talks will be recorded and livestreamed again by [Ubicast](https://www.ubicast.eu/) and will be made available for viewing after the conference.
+Talks were recorded and livestreamed again by [Ubicast](https://www.ubicast.eu/) and are available for viewing at [GStreamer Conference 2026 videos](https://gstconf.ubicast.tv/channels/gstreamer-conference-2026).
 
 ## Showcase or Lightning Talks {#lightning-talks}
 
@@ -323,6 +327,8 @@ This anti-harassment policy is based on the [XDC 2024 code of conduct](https://i
 If you have any questions about the GStreamer Conference or are considering [becoming a sponsor](/documents/gstreamer-conference-sponsor-brief-2026.pdf) please [get in touch](mailto:conference-2026@gstreamer.org).
 
 ## Conference News and Updates {#news}
+
+*2026-December-21*: Talk recordings are now available on the [GStreamer Conference 2026 channel on ubicast.tv](https://gstconf.ubicast.tv/channels/gstreamer-conference-2026). Many thanks to Ubicast for recording the talks again!
 
 *2026-October-08*: Friday evening social event details added (location: [Dim Sum Spot & Pub Anděl!](https://www.dimsumspot.cz/index-en.html), same place as the "Clock" pub/bar.
 
