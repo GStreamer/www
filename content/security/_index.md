@@ -9,6 +9,8 @@ Security notifications or problems should be reported in [GitLab](https://gitlab
 [filing an issue](https://gitlab.freedesktop.org/gstreamer/gstreamer/-/issues/new?issue[confidential]=true)
 and marking it as *confidential* before submitting it (if you follow the link on the left the confidential checkbox should already be ticked).
 
+**Please note: We are not accepting new security issues at the moment. Please come back after the holiday period, from 7 January 2027 onwards. Thank you for your understanding.**
+
 If you have patches, please attach them to the confidential issue and not via a merge requests, as merge requests are always public immediately.
 
 **Always** include proof-of-concepts, specially crafted files or bitstreams, or testcases with your reports as a proof that your findings are valid.
